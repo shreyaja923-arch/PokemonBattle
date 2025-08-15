@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokémon Battle</title>
+<style>
+  body { font-family: Arial, sans-serif; text-align: center; }
+  .cards { display: flex; justify-content: center; gap: 20px; margin-top: 20px; }
+  .card { border: 2px solid #333; border-radius: 10px; padding: 10px; width: 200px; cursor: pointer; }
+  .selected { border-color: blue; }
+  .win { background-color: lightgreen; }
+  .lose { background-color: lightcoral; }
+  .tie { background-color: lightyellow; }
+  .pic { width: 100px; height: 100px; object-fit: contain; }
+  #scoreboard { margin-top: 20px; font-size: 18px; }
+  #statSelection button.selected { background-color: lightblue; }
+</style>
+</head>
+<body>
+
+<h1>Pokémon Battle</h1>
+
+<div id="statSelection">
+  <button data-stat="attack" class="selected">Attack</button>
+  <button data-stat="defense">Defense</button>
+  <button data-stat="speed">Speed</button>
+</div>
+
+<div class="cards">
+  <div id="leftCard" class="card">
+    <h3 class="name">Loading…</h3>
+    <img class="pic" src="" alt="Pokémon">
+    <p>Attack: <span data-stat="attack">0</span></p>
+    <p>Defense: <span data-stat="defense">0</span></p>
+    <p>Speed: <span data-stat="speed">0</span></p>
+    <p>Abilities: <span class="abilities"></span></p>
+  </div>
+
+  <div id="rightCard" class="card">
+    <h3 class="name">Loading…</h3>
+    <img class="pic" src="" alt="Pokémon">
+    <p>Attack: <span data-stat="attack">0</span></p>
+    <p>Defense: <span data-stat="defense">0</span></p>
+    <p>Speed: <span data-stat="speed">0</span></p>
+    <p>Abilities: <span class="abilities"></span></p>
+  </div>
+</div>
+
+<div>
+  <button id="newBattle">New Battle</button>
+  <button id="reset">Reset</button>
+</div>
+
+<p id="battleMessage"></p>
+<div id="scoreboard">
+  Wins: <span id="wins">0</span> |
+  Losses: <span id="losses">0</span> |
+  Ties: <span id="ties">0</span>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* Reset default browser margins & paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Give the page a background and nice font */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+/* Center all content */
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Headings */
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 1.1em;
+    line-height: 1.5;
+    color: #555;
+}
+.selected { outline: 2px solid #38bdf8; } /* blue border for selected */
+.win { background-color: rgba(34,197,94,0.2); } /* green */
+.lose { background-color: rgba(239,68,68,0.2); } /* red */
+.tie { background-color: rgba(234,179,8,0.2); } /* yellow */
+.types span {
+    background-color: #eee;
+    color: #333;
+    margin-right: 5px;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    display: inline-block;
+  }
+  .abilities span {
+    margin: 0 2px;
+    padding: 2px 4px;
+    border-radius: 4px;
+    background: #ffe0a0;
+  }
+  
+  
